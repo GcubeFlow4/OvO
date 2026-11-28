@@ -804,6 +804,20 @@
                 "using": false
             }
         },
+        "mekk": {
+            "name": "Mekk",
+            "author": "GcubeFlow4",
+            "desc": "wsp mekkoanian",
+            "url": "../src/skins/mekkoanian.png",
+            "icon": "../src/skins/icons/mekkoanian icon.png",
+            "version": ["1.4", "1.4.2", "1.4.3", "1.4.4", "1.4.5"],
+            "tags": ["community"],
+            "replaces": "ada",
+            "defaultSettings": {
+                "favorite": false,
+                "using": false
+            }
+        },
         "gcube": {
             "name": "GcubeFlow4",
             "author": "GcubeFlow4",
